@@ -15,6 +15,7 @@ Focused on Crypto and Stego for now...
 | [Ares](https://github.com/bee-san/Ares)| Discord based auto crypto solver|:star:|
 | [CyberChef](https://gchq.github.io/CyberChef)  | Web app for analysing and decoding data.  |:star::star::star:|
 | [dcode](https://dcode.fr/en) | Solvers for Crypto, Maths and Encodings online.|:star::star::star:|
+| [encode-decode.com](https://encode-decode.com/) | Browser-based cryptography and CTF decoding tools. | |
 | ---- Oracle attacks --- ||
 | [PadBuster](https://github.com/AonCyberLabs/PadBuster) | Automated script for performing Padding Oracle attacks.|:star:|
 | [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker)| A CLI tool to execute padding oracle attacks. |:star:|
